@@ -1,0 +1,17 @@
+[
+    {
+        "model": "Nexon",
+        "year": 2023,
+        "service_cost": 5000
+    },
+    {
+        "model": "Punch",
+        "year": 2022,
+        "service_cost": 3000
+    },
+    {
+        "model": "Harrier",
+        "year": 2024,
+        "service_cost": 8000
+    }
+]
